@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tamancão 4.0 - Aprenda a fazer sabão ecológico artesanal reutilizando óleo de cozinha. Sustentabilidade e economia para sua casa.">
+    <title>Tamancão 4.0 | Sabão Ecológico</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .step-card { transition: all 0.3s ease; border: 1px solid #e5e7eb; }
+        .step-card:hover { transform: translateY(-5px); border-color: #16a34a; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .img-container { aspect-ratio: 4/3; overflow: hidden; border-radius: 0.75rem; }
+        .img-container img { width: 100%; height: 100%; object-fit: cover; }
+        .glass-effect { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i data-lucide="leaf" class="text-green-600"></i>
+                <span class="text-2xl font-bold text-gray-900">Tamancão <span class="text-green-600">4.0</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#inicio" class="text-sm font-medium hover:text-green-600 transition">Início</a>
+                <a href="#tutorial" class="text-sm font-medium hover:text-green-600 transition">Competências</a>
+                <a href="#beneficios" class="text-sm font-medium hover:text-green-600 transition">Projeto</a>
+            </div>
+            <div class="hidden md:flex relative group">
+                <button class="p-2 hover:bg-gray-100 rounded-full transition text-gray-600 hover:text-green-600">
+                    <i data-lucide="more-horizontal"></i>
+                </button>
+                <!-- Menu Dropdown das Oficinas -->
+                <div class="absolute top-full right-0 mt-1 w-56 bg-white border border-gray-100 rounded-2xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 overflow-hidden">
+                    <div class="bg-gray-50 px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">
+                        Oficinas
+                    </div>
+                    <div class="py-1">
+                        <a href="oficinas.html#sabao" class="flex items-center px-4 py-3 text-gray-700 hover:bg-green-50 hover:text-green-600 transition">Sabão</a>
+                        <a href="oficinas.html#kokedama" class="flex items-center px-4 py-3 text-gray-700 hover:bg-green-50 hover:text-green-600 transition">Kokedama</a>
+                        <a href="oficinas.html#creme" class="flex items-center px-4 py-3 text-gray-700 hover:bg-green-50 hover:text-green-600 transition">Creme Hidratante</a>
+                        <a href="oficinas.html#biojoias" class="flex items-center px-4 py-3 text-gray-700 hover:bg-green-50 hover:text-green-600 transition">Biojoias</a>
+                    </div>
+                </div>
+            </div>
+            <button class="md:hidden" id="menu-btn"><i data-lucide="menu"></i></button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 p-4 space-y-4">
+            <a href="#inicio" class="block font-medium">Início</a>
+            <a href="#tutorial" class="block font-medium">Competências</a>
+            <a href="#beneficios" class="block font-medium">Projeto</a>
+            <hr>
+            <div class="grid grid-cols-2 gap-2 text-sm">
+                <a href="oficinas.html#sabao" class="p-2 bg-green-50 text-green-700 rounded-lg">Sabão</a>
+                <a href="oficinas.html#kokedama" class="p-2 bg-green-50 text-green-700 rounded-lg">Kokedama</a>
+                <a href="oficinas.html#creme" class="p-2 bg-green-50 text-green-700 rounded-lg">creme hidratante</a>
+                <a href="oficinas.html#biojoias" class="p-2 bg-green-50 text-green-700 rounded-lg">Biojoias</a>
+            
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-24 pb-12 px-6">
+        <div class="container mx-auto">
+            <div class="relative h-[500px] w-full shadow-2xl rounded-3xl overflow-hidden group">
+                <img src="tamancao4.jpg" alt="Tamancão 4.0 Cover" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-transparent flex items-center">
+                    <div class="max-w-xl ml-12 text-white">
+                        <h1 class="text-5xl font-extrabold mb-4 leading-tight">Inovação Social e Sustentabilidade</h1>
+                        <p class="text-lg text-gray-200 mb-8">Transformando o território do Tamancão através da tecnologia, educação ambiental e pensamento crítico.</p>
+                        <a href="#tutorial" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full font-bold transition-all inline-flex items-center gap-2">Conhecer o Projeto <i data-lucide="arrow-right" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Tutorial com as Imagens 2, 3 e 4 -->
+    <section id="tutorial" class="py-20 bg-white px-6">
+        <div class="container mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-4xl font-bold mb-4">Competências do Projeto</h2>
+                <div class="h-1.5 w-24 bg-green-600 mx-auto rounded-full"></div>
+                <p class="mt-6 text-lg text-gray-600">Habilidades e conhecimentos que desenvolvemos ao longo da eletiva.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Competência 1 -->
+                <div class="step-card bg-white p-8 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="bg-green-100 text-green-700 w-8 h-8 flex items-center justify-center rounded-full font-bold">1</span>
+                        <h3 class="text-xl font-bold text-gray-800">habilidades 1
+                        </h3>
+                    </div>
+                    <p class="text-gray-600 text-base leading-relaxed">Analisar processos políticos, ambientais e culturais para compreender o território de forma crítica, tomando decisões baseadas em evidências científicas e responsabilidade social.</p>
+                </div>
+
+                <!-- Competência 2 -->
+                <div class="step-card bg-white p-8 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="bg-green-100 text-green-700 w-8 h-8 flex items-center justify-center rounded-full font-bold">2</span>
+                        <h3 class="text-xl font-bold text-gray-800">habilidades 2</h3>
+                    </div>
+                    <p class="text-gray-600 text-base leading-relaxed">Capacidade de projetar e implementar soluções digitais que integrem identidade cultural, consciência ambiental e inovação tecnológica de forma ética e sustentável.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios Section -->
+    <section id="beneficios" class="py-20 bg-green-50 px-6">
+        <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Justificativa do Projeto</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed text-lg">Buscamos integrar diferentes áreas do conhecimento para resolver problemas reais da nossa comunidade. O reaproveitamento de materiais não é apenas uma técnica, mas uma filosofia de vida.</p>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-3 text-gray-700"><i data-lucide="check-circle" class="text-green-600 mt-1"></i> Redução do impacto ambiental local.</li>
+                    <li class="flex items-start gap-3 text-gray-700"><i data-lucide="check-circle" class="text-green-600 mt-1"></i> Promoção do empreendedorismo sustentável.</li>
+                </ul>
+            </div>
+            <div class="bg-green-600 p-8 rounded-3xl text-white">
+                <blockquote class="text-2xl font-light italic mb-6">"Transformamos o bairro em um território de aprendizagem onde Filosofia, Biologia e Tecnologia se integram para desenvolver o protagonismo estudantil."</blockquote>
+                <p class="font-bold">— Equipe de Sustentabilidade</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-6">
+        <div class="container mx-auto text-center">
+            <div class="flex items-center justify-center gap-2 mb-6">
+                <i data-lucide="leaf" class="text-green-500"></i>
+                <span class="text-2xl font-bold">Tamancão 4.0</span>
+            </div>
+            <p class="text-gray-400 mb-8">Transformando resíduos em soluções sustentáveis.</p>
+            <div class="flex justify-center gap-6 mb-8 text-gray-400">
+                <a href="#" class="hover:text-white"><i data-lucide="instagram"></i></a>
+                <a href="#" class="hover:text-white"><i data-lucide="facebook"></i></a>
+                <a href="#" class="hover:text-white"><i data-lucide="mail"></i></a>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-sm text-gray-500">
+                &copy; 2026 Todos os direitos reservados para os desenvolvedores do Tamancão 4.0
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
